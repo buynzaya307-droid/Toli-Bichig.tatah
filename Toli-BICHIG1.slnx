@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../Toli_bichig/CSharp_лаборатори.csproj" />
+  <Project Path="Toli-BICHIG1.vdproj" Type="Installer">
+    <Build />
+  </Project>
+</Solution>
